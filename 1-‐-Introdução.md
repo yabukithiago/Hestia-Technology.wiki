@@ -1,27 +1,30 @@
 # Introdução ao Projeto _Hestia Technology_
 
-# Objetivos
-- Implementar uma plataforma integrada que centralize informações e processos, proporcionando maior eficiência operacional.
-- Desenvolver ferramentas de análise de dados para embasar decisões estratégicas e melhorar a qualidade das soluções oferecidas.
-- Automatizar tarefas repetitivas para liberar tempo dos funcionários, aumentando a produtividade.
-- Estabelecer um canal de comunicação transparente e eficaz com os clientes, fortalecendo relacionamentos.
-- Melhorar a competitividade da empresa no mercado de consultoria, resultando em aumento da satisfação do cliente e crescimento sustentável.
+# Descrição do Problema:
+O problema que o aplicativo de gestão de consultoria visa resolver é a falta de uma plataforma centralizada e eficiente para gerenciar todas as atividades relacionadas à consultoria. Atualmente, muitas consultorias enfrentam desafios na organização de projetos, comunicação interna, acompanhamento de tarefas e gerenciamento de documentos. A ausência de uma solução integrada resulta em perda de tempo, falta de eficiência e potencial desorganização nas operações da consultoria.
 
-# Descrição do Problema
-A empresa de gestão de consultoria enfrenta desafios relacionados à eficiência operacional, tomada de decisões estratégicas e otimização de processos internos. A falta de integração de sistemas, informações descentralizadas e a ausência de uma plataforma unificada dificultam a maximização dos recursos e a entrega eficaz de soluções aos clientes. Há uma necessidade clara de superar essas limitações para garantir a competitividade no mercado e melhorar a satisfação dos clientes.
+# Relevância do Problema:
+A relevância desse problema reside na crescente demanda por serviços de consultoria em diversos setores. Com o aumento da complexidade dos projetos e a necessidade de colaboração efetiva entre equipes, torna-se essencial ter uma plataforma que otimize os processos, melhore a comunicação e forneça insights para a tomada de decisões estratégicas. A falta de uma solução eficiente pode prejudicar a competitividade, a qualidade do serviço e a satisfação do cliente.
 
-# Relevância do problema
-A eficácia operacional e a capacidade de oferecer soluções de consultoria ágeis e personalizadas são cruciais no setor de consultoria. A falta de integração e eficiência pode levar a atrasos, erros e impactar negativamente a qualidade do serviço prestado. Isso não apenas compromete a satisfação do cliente, mas também afeta a reputação da empresa e sua capacidade de reter e atrair novos negócios. Portanto, resolver esses problemas é fundamental para sustentar o crescimento e a competitividade no mercado.
+# Motivação para a Resolução do Problema:
+A motivação para resolver esse problema é impulsionada pela busca por eficiência operacional, melhoria na qualidade dos serviços prestados e, consequentemente, aprimoramento da reputação da consultoria no mercado. A automação de tarefas, a centralização de informações e a facilitação da comunicação entre os membros da equipe são aspectos-chave que impulsionarão a eficácia global da consultoria.
 
-# Motivação para resolução do problema
-A resolução desses desafios proporcionará à empresa uma vantagem competitiva significativa. Com uma infraestrutura integrada e processos otimizados, a empresa poderá oferecer soluções de consultoria mais eficazes e ágeis, aumentando a satisfação do cliente e melhorando a reputação no mercado. Além disso, a eficiência interna resultará em custos operacionais reduzidos, permitindo uma alocação mais eficiente de recursos e um aumento na rentabilidade.
+# Atores do Sistema e Necessidades:
+- Consultores: Necessitam de uma plataforma que facilite a colaboração, o acompanhamento de projetos, o gerenciamento de tarefas e o acesso rápido a informações relevantes.
+- Gestores: Precisam de ferramentas para monitorar o desempenho da equipe, avaliar a eficiência dos projetos em andamento e tomar decisões informadas.
+- Clientes: Desejam transparência e facilidade de comunicação para acompanhar o progresso dos projetos, acessar documentos importantes e fornecer feedback de forma eficaz.
+- Administradores de Sistema: Responsáveis pela manutenção e atualização da plataforma, garantindo sua segurança e integridade.
 
-# Atores e suas necessidades
-- Funcionários da Consultoria: Necessitam de acesso fácil a informações integradas, ferramentas eficientes de colaboração e automação de tarefas repetitivas para aumentar a produtividade.
-- Clientes: Buscam soluções personalizadas e rápidas, precisam de transparência no processo de consultoria e comunicação eficaz.
-- Sistemas Internos: Necessidade de integração para garantir fluxos de trabalho eficientes e compartilhamento de dados em tempo real.
+# Stakeholders:
+- Clientes da Consultoria: São os principais interessados nos serviços da consultoria, buscando resultados eficazes e transparentes.
+- Investidores: Buscam retorno sobre o investimento, associado ao aumento da eficiência e competitividade da consultoria.
+- Equipe Interna da Consultoria: Inclui consultores, gestores e administradores, cujo desempenho e eficácia são impactados diretamente pela solução implementada.
 
-# Stakeholders
-- Clientes: Interessados na qualidade e eficácia das soluções de consultoria.
-- Funcionários: Preocupados com a eficiência operacional e a qualidade do trabalho.
-- Investidores: Buscam retorno sobre o investimento e crescimento sustentável da empresa.
+# Objetivos Gerais do Projeto:
+- Desenvolver uma plataforma intuitiva e integrada para gestão de consultoria.
+- Facilitar a colaboração entre os membros da equipe, melhorando a eficiência operacional.
+- Proporcionar transparência aos clientes, permitindo o acompanhamento detalhado dos projetos.
+- Automatizar tarefas rotineiras para otimizar o tempo da equipe.
+- Fornecer relatórios e análises que auxiliem na tomada de decisões estratégicas.
+- Garantir a segurança e integridade dos dados armazenados na plataforma.
+- Melhorar a competitividade da consultoria no mercado, resultando em satisfação do cliente e crescimento sustentável.
