@@ -5,6 +5,6 @@
 </p>
 
 # Visão Geral
-A Hestia Technology é uma empresa especializada na gestão eficiente de consultorias, proporcionando soluções inovadoras e tecnológicas para otimizar processos, aumentar a eficácia operacional e impulsionar o sucesso de nossos clientes.
+A Hestia Technology é uma empresa especializada na gestão eficiente de consultorias, proporcionando soluções inovadoras e tecnológicas para otimizar processos, aumentar a eficácia operacional e impulsionar o sucesso dos nossos clientes.
 
 
