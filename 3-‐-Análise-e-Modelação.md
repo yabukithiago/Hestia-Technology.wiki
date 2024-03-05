@@ -2,22 +2,52 @@
 
 ## Diagramas BPMN
 ### Processo de Consultoria
+<div align = "center">
+
 ![Processo de Consultoria](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/6f9fb5e7-261b-4a5c-99aa-b95d05cd29b8)
+</div>
 
 - Sub-Processo de Coleta de Documentos do Cliente
+<div align = "center">
+
 ![Sub-Processo de Coleta de Documentos do Cliente](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/c516fa65-2edb-4448-9963-547a414972d3)
+</div>
 
 ### Gestão Interna
+<div align = "center">
+
 ![Gestão Interna](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/40888af2-a6b2-462c-92c5-c2bc2394a410)
+</div>
 
 - Sub-Processo de Treinamento dos Colaboradores
+<div align = "center">
+
 ![Sub-Processo de Treinamento dos Colaboradores](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/d0133a04-7df5-4842-86e6-f3763862b4ff)
+</div>
 
 ### Relacionamento com Cliente
+<div align = "center">
 
+![Relacionamento com Cliente](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/292deca9-dc4a-43c0-a251-70582795879e)
+</div>
+
+- Sub-Processo de Tratamento de Soluções
+<div align = "center">
+
+![Sub-Processo de Tratamento de Soluções](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/f9093e0f-248c-4c4a-aaac-da39c0184ecf)
+</div>
+
+- Sub-Processo de Resolução de Problemas
+<div align = "center">
+
+![Sub-Processo de Resolução de Problemas](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/88020177-505a-4228-8e62-8d262787eb49)
+</div>
 
 ## Diagrama Casos de Uso
+<div align = "center">
+
 ![diagrama caso de uso](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/075211ad-3cc8-4ffb-bc3d-8df706368d79)
+</div>
 
 ## Diagrama de Classes
 
