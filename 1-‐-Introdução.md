@@ -28,3 +28,10 @@ A motivação para resolver esse problema é impulsionada pela busca por eficiê
 - Fornecer relatórios e análises que auxiliem na tomada de decisões estratégicas.
 - Garantir a segurança e integridade dos dados armazenados na plataforma.
 - Melhorar a competitividade da consultoria no mercado, resultando em satisfação do cliente e crescimento sustentável.
+
+# Processos de Negócio
+| Área                           | Descrição                                                    | Etapas                                                              | Recursos                                               |
+|-------------------------------|--------------------------------------------------------------|---------------------------------------------------------------------|--------------------------------------------------------|
+| Criação de Orçamentos        | Criar orçamentos precisos e personalizados para clientes    | 1. Recolher informações <br> 2. Criar o orçamento <br> 3. Enviar o orçamento <br> 4. Negociação e aprovação | Software de gestão de projetos, Modelos de orçamento, Calculadora de custos |
+| Gestão de Tarefas e Prazos   | Atribuir tarefas, definir prazos e acompanhar o progresso do projeto | 1. Criar lista de tarefas <br> 2. Verificar o progresso <br> 3. Gestão de prazos | Software de gestão de projetos, Gráficos de Gantt, Sistema de notificação |
+| Comunicação e Colaboração    | Facilitar a comunicação e a colaboração entre a equipe e o cliente | 1. Definir canais de comunicação <br> 2. Partilha de informações <br> 3. Reuniões regulares | Software de gestão de projetos, Ferramentas de comunicação online, Repositório central de informações |
