@@ -9,8 +9,6 @@
 
 ## Diagrama Casos de Uso
 
-## Diagrama Entidade-Relacionamento
-
 ## Diagrama de Classes
 
 ## Diagrama de Sequência
