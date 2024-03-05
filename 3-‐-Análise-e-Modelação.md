@@ -13,6 +13,9 @@
 - Sub-Processo de Treinamento dos colaboradores
 ![Sub-Processo de Treinamento dos colaboradores](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/50657a1d-ff2c-4389-a405-fbbf2b21c6b5)
 
+### Relacionamento com Cliente
+
+
 ## Diagrama Casos de Uso
 
 ## Diagrama de Classes
