@@ -10,8 +10,8 @@
 ### Gestão Interna
 ![Gestão Interna](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/40888af2-a6b2-462c-92c5-c2bc2394a410)
 
-- Sub-Processo de Treinamento dos colaboradores
-![Sub-Processo de Treinamento dos colaboradores](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/50657a1d-ff2c-4389-a405-fbbf2b21c6b5)
+- Sub-Processo de Treinamento dos Colaboradores
+![Sub-Processo de Treinamento dos Colaboradores](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/d0133a04-7df5-4842-86e6-f3763862b4ff)
 
 ### Relacionamento com Cliente
 
