@@ -3,6 +3,8 @@
 ## Diagramas BPMN
 ### Processo de Consultoria
 ![Processo de Consultoria](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/6f9fb5e7-261b-4a5c-99aa-b95d05cd29b8)
+
+- Sub-Processo de Coleta de Documentos do Cliente
 ![Sub-Processo de Coleta de Documentos do Cliente](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/c516fa65-2edb-4448-9963-547a414972d3)
 
 ### Gestão Interna
