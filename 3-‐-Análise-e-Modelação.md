@@ -17,6 +17,7 @@
 
 
 ## Diagrama Casos de Uso
+![diagrama caso de uso](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/075211ad-3cc8-4ffb-bc3d-8df706368d79)
 
 ## Diagrama de Classes
 
