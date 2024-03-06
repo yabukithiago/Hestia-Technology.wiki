@@ -5,4 +5,10 @@
 # Visão Geral
 A Hestia Technology é uma empresa especializada na gestão eficiente de consultorias, proporcionando soluções inovadoras e tecnológicas para otimizar processos, aumentar a eficácia operacional e impulsionar o sucesso dos nossos clientes.
 
+# Arquitetura Técnica
+- Backend em C#
+- Definição do API em OpenAPI
+- Base de Dados: PostgreSQL
+
+
 
