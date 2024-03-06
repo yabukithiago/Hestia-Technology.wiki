@@ -50,6 +50,7 @@
 </div>
 
 ## Diagrama Entidade-Relação
+![image](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/1d018b0b-4a01-4435-9fbc-904856746911)
 
 ## Diagrama de Classes
 
