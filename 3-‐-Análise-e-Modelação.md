@@ -1,7 +1,7 @@
 # Diagramas
 
 ## Diagramas BPMN
-### Processo de Consultoria
+### Diagrama BPMN do Processo de Consultoria
 <div align = "center">
 
 ![Processo de Consultoria](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/6f9fb5e7-261b-4a5c-99aa-b95d05cd29b8)
@@ -13,7 +13,7 @@
 ![Sub-Processo de Coleta de Documentos do Cliente](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/c516fa65-2edb-4448-9963-547a414972d3)
 </div>
 
-### Gestão Interna
+### Diagrama BPMN da Gestão Interna
 <div align = "center">
 
 ![Gestão Interna](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/40888af2-a6b2-462c-92c5-c2bc2394a410)
@@ -25,7 +25,7 @@
 ![Sub-Processo de Treinamento dos Colaboradores](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/d0133a04-7df5-4842-86e6-f3763862b4ff)
 </div>
 
-### Relacionamento com Cliente
+### Diagrama BPMN do Relacionamento com Cliente
 <div align = "center">
 
 ![Relacionamento com Cliente](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/292deca9-dc4a-43c0-a251-70582795879e)
