@@ -1,4 +1,4 @@
-# Diagramas
+# Diagramas UML
 
 ## Diagramas BPMN
 ### Diagrama BPMN do Processo de Consultoria
