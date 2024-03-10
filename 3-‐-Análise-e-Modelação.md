@@ -58,3 +58,8 @@
 ## Diagrama de Sequência
 
 # Mockups
+![imagem](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/cf924079-1d59-4b8b-83fb-a6996ed0f51c)
+![imagem](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/d1cc914a-aa5e-4539-8727-813dc2badd71)
+![imagem](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/bb318a06-c4de-46c8-889a-87310e47b8da)
+![imagem](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/64261d30-ce13-43f4-a4dc-7ed18a4ca342)
+![imagem](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/53e8cfee-4f31-4cf8-bb8b-cbd7f5400264)
