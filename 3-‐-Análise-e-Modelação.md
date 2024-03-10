@@ -55,7 +55,20 @@
 ## Diagrama de Classes
 ![Diagrama de Classes](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/0198ef7a-b171-44b7-8c77-9d6b59091ef7)
 
-## Diagrama de Sequência
+## Diagrama de Sequência-Criar projeto
+![Captura de ecrã 2024-03-10 173444](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/41de3d1c-0121-4fdc-bcef-c0199ceb8d47)
+
+## Diagrama de Sequência-Visualizar projeto
+![Captura de ecrã 2024-03-10 173755](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/b1e0e8dc-9196-4532-ac5b-a0e962ed46d8)
+
+## Diagrama de Sequência-Atribuir tarefas
+![Captura de ecrã 2024-03-10 174010](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/4bf52151-0a20-4356-b308-f9907ab45ffb)
+
+## Diagrama de Sequência-Convite Cliente
+![Captura de ecrã 2024-03-10 180927](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/7660add2-a999-4041-b650-a7ffa64bd748)
+
+## Diagrama de Sequência-Comunicação
+![Captura de ecrã 2024-03-10 190417](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/a71e3581-e157-40f6-9cf2-b455768848ba)
 
 # Mockups
 ![imagem](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/cf924079-1d59-4b8b-83fb-a6996ed0f51c)
