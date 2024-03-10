@@ -56,7 +56,7 @@
 ![Diagrama de Classes](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/0198ef7a-b171-44b7-8c77-9d6b59091ef7)
 
 ## Diagrama de Sequência-Criar Projeto
-![Captura de ecrã 2024-03-10 173444](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/41de3d1c-0121-4fdc-bcef-c0199ceb8d47)
+![Captura de ecrã 2024-03-10 191202](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/93e7b577-1dae-4fd3-b093-42638356640a)
 
 ## Diagrama de Sequência-Visualizar Projeto
 ![Captura de ecrã 2024-03-10 173755](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/b1e0e8dc-9196-4532-ac5b-a0e962ed46d8)
