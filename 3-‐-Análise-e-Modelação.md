@@ -16,6 +16,7 @@
 <div align = "center">
 
 ![Comunicação e Colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/f0aa98ce-21d0-49fc-b42b-a24c5c103a6f)
+</div>
 
 ## Diagrama Casos de Uso
 <div align = "center">
