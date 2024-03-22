@@ -1,47 +1,21 @@
 # Diagramas UML
 
 ## Diagramas BPMN
-### Diagrama BPMN do Processo de Consultoria
+### Diagrama BPMN da Criação de Orçamentos
 <div align = "center">
 
-![Processo de Consultoria](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/6f9fb5e7-261b-4a5c-99aa-b95d05cd29b8)
+![Criação de Orçamentos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/22b6a5e1-22db-4647-9ee5-c4df84c99502)
 </div>
 
-- Sub-Processo de Coleta de Documentos do Cliente
+### Diagrama BPMN da Gestão de Tarefas e Prazos
 <div align = "center">
 
-![Sub-Processo de Coleta de Documentos do Cliente](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/c516fa65-2edb-4448-9963-547a414972d3)
-</div>
+![Gestão de Tarefas e Prazos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/42754cc3-e804-4897-9ebc-9d22e3e974b4)</div>
 
-### Diagrama BPMN da Gestão Interna
+### Diagrama BPMN de Comunicação e Colaboração
 <div align = "center">
 
-![Gestão Interna](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/40888af2-a6b2-462c-92c5-c2bc2394a410)
-</div>
-
-- Sub-Processo de Treinamento dos Colaboradores
-<div align = "center">
-
-![Sub-Processo de Treinamento dos Colaboradores](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/d0133a04-7df5-4842-86e6-f3763862b4ff)
-</div>
-
-### Diagrama BPMN do Relacionamento com Cliente
-<div align = "center">
-
-![Relacionamento com Cliente](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/292deca9-dc4a-43c0-a251-70582795879e)
-</div>
-
-- Sub-Processo de Tratamento de Soluções
-<div align = "center">
-
-![Sub-Processo de Tratamento de Soluções](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/f9093e0f-248c-4c4a-aaac-da39c0184ecf)
-</div>
-
-- Sub-Processo de Resolução de Problemas
-<div align = "center">
-
-![Sub-Processo de Resolução de Problemas](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/88020177-505a-4228-8e62-8d262787eb49)
-</div>
+![Comunicação e Colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/f0aa98ce-21d0-49fc-b42b-a24c5c103a6f)
 
 ## Diagrama Casos de Uso
 <div align = "center">
