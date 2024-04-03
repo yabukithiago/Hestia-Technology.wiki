@@ -5,6 +5,19 @@
 | Gestão de Tarefas e Prazos   | Atribuir tarefas, definir prazos e acompanhar o progresso do projeto | 1. Criar lista de tarefas <br> 2. Verificar o progresso <br> 3. Gestão de prazos | Software de gestão de projetos, Gráficos de Gantt, Sistema de notificação |[BPMN Gestão de Tarefas e Prazos](https://github.com/yabukithiago/Hestia-Technology/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o#diagrama-bpmn-da-gest%C3%A3o-de-tarefas-e-prazos)
 | Comunicação e Colaboração    | Facilitar a comunicação e a colaboração entre a equipe e o cliente | 1. Partilha de informações <br> 2. Reuniões regulares | Software de gestão de projetos, Ferramentas de comunicação online, Repositório central de informações |[BPMN Comunicação e Colaboração](https://github.com/yabukithiago/Hestia-Technology/wiki/3-%E2%80%90-An%C3%A1lise-e-Modela%C3%A7%C3%A3o#diagrama-bpmn-de-comunica%C3%A7%C3%A3o-e-colabora%C3%A7%C3%A3o)
 
+
+
+
+# Requisitos Não Funcionais
+| RNF ID | Requisito não funcional | Especificação | Características |
+|--------|--------------------------|---------------|-----------------|
+| 1      | Usabilidade              | Garantir uma interface intuitiva para facilitar a utilização do sistema. | O sistema deve permitir que os utilizadores completem as suas tarefas com facilidade e eficiência |
+| 2      | Performance              | Assegurar que o sistema seja rápido e responsivo, mesmo com grandes volumes de dados e utilizadores simultâneos. | O sistema deve ser capaz de lidar com até 1000 utilizadores simultâneos sem degradação significativa do desempenho, também o tempo de resposta para ações comuns deve ser inferior a 2 segundos |
+| 3      | Escalabilidade           | Projetar o sistema de forma que possa escalar facilmente para lidar com o crescimento da empresa e o aumento na demanda de clientes. | O sistema deve ser capaz de escalar horizontalmente para lidar com um aumento significativo dos clientes, a arquitetura do sistema deve também ser de suportar a adição de novos servidores |
+| 4      | Compatibilidade          | Certificar-se que o sistema seja compatível com diferentes dispositivos e navegadores, para garantir uma experiência consistente em todas as plataformas. | O sistema deve ser compatível com as últimas versões dos navegadores mais populares, como Google Chrome, Firefox, etc. O sistema deve ser responsivo e compatível com dispositivos desktop, tablets e smartphones. |
+| 5      | Segurança                | Implementar medidas de segurança para proteger o sistema contra ameaças externas. | Todos os dados transmitidos entre cliente e servidor devem ser criptografados, deve existir um sistema de controlo de acesso para garantir que apenas utilizadores autorizados tenham acesso às informações sensíveis, o sistema deve também registar todas as atividades dos utilizadores, incluindo tentativas de acesso não autorizadas |
+| 6      | Manutenção               | Facilitar a manutenção e atualização do sistema, garantindo que novas funcionalidades possam ser adicionadas e problemas possam ser corrigidos de forma eficiente. | Deve ser possível aplicar atualizações de software sem interromper a operação do sistema, deve existir ferramentas para monitorizar em tempo real para detetar problemas de desempenho e disponibilidade |
+
 # Product Backlog
 | ID  | Priority | As the user ...                      | I want ...                                      | So that...                                          | Estimate (hours) | Status |
 |-----|----------|--------------------------------------|-------------------------------------------------|-----------------------------------------------------|------------------|--------|
@@ -32,15 +45,4 @@
 | 22  | Low      | All Users                            | to receive notifications about important project updates and deadlines | I am aware of any changes or deadlines that may impact me | 1.5              | Todo   |
 | 23  | Low      | Team Leader                          | to be able to share documents and resources with team members | I can ensure that everyone has access to the information they need | 3                | Todo   |
 | 24  | Low      | Employee                             | to communicate with team members and managers through the system | I can ask questions, report issues, and stay informed about project updates | 4                | Todo   |
-
-
-# Requisitos Não Funcionais
-| RNF ID | Requisito não funcional | Especificação | Características |
-|--------|--------------------------|---------------|-----------------|
-| 1      | Usabilidade              | Garantir uma interface intuitiva para facilitar a utilização do sistema. | O sistema deve permitir que os utilizadores completem as suas tarefas com facilidade e eficiência |
-| 2      | Performance              | Assegurar que o sistema seja rápido e responsivo, mesmo com grandes volumes de dados e utilizadores simultâneos. | O sistema deve ser capaz de lidar com até 1000 utilizadores simultâneos sem degradação significativa do desempenho, também o tempo de resposta para ações comuns deve ser inferior a 2 segundos |
-| 3      | Escalabilidade           | Projetar o sistema de forma que possa escalar facilmente para lidar com o crescimento da empresa e o aumento na demanda de clientes. | O sistema deve ser capaz de escalar horizontalmente para lidar com um aumento significativo dos clientes, a arquitetura do sistema deve também ser de suportar a adição de novos servidores |
-| 4      | Compatibilidade          | Certificar-se que o sistema seja compatível com diferentes dispositivos e navegadores, para garantir uma experiência consistente em todas as plataformas. | O sistema deve ser compatível com as últimas versões dos navegadores mais populares, como Google Chrome, Firefox, etc. O sistema deve ser responsivo e compatível com dispositivos desktop, tablets e smartphones. |
-| 5      | Segurança                | Implementar medidas de segurança para proteger o sistema contra ameaças externas. | Todos os dados transmitidos entre cliente e servidor devem ser criptografados, deve existir um sistema de controlo de acesso para garantir que apenas utilizadores autorizados tenham acesso às informações sensíveis, o sistema deve também registar todas as atividades dos utilizadores, incluindo tentativas de acesso não autorizadas |
-| 6      | Manutenção               | Facilitar a manutenção e atualização do sistema, garantindo que novas funcionalidades possam ser adicionadas e problemas possam ser corrigidos de forma eficiente. | Deve ser possível aplicar atualizações de software sem interromper a operação do sistema, deve existir ferramentas para monitorizar em tempo real para detetar problemas de desempenho e disponibilidade |
 
