@@ -4,7 +4,7 @@
 ### Diagrama BPMN da Criação de Orçamentos
 <div align = "center">
 
-![Criação de Orçamentos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/22b6a5e1-22db-4647-9ee5-c4df84c99502)
+![Criação de Orçamentos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/99d5fde4-5456-4da9-a9e9-d0ca441a7cd9)
 </div>
 
 ### Diagrama BPMN da Gestão de Tarefas e Prazos
@@ -15,7 +15,7 @@
 ### Diagrama BPMN de Comunicação e Colaboração
 <div align = "center">
 
-![Comunicação e Colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/f0aa98ce-21d0-49fc-b42b-a24c5c103a6f)
+![Comunicação e Colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/79af6c00-beb8-46ef-b5cb-84ddebcc8336)
 </div>
 
 ## Diagrama Casos de Uso
