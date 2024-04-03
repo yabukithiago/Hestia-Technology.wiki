@@ -27,7 +27,8 @@
 ## Diagrama Entidade-Relação
 <div align = "center">
 
-![Diagrama de ER](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/efc0e5c3-613a-4c48-b8fd-56aa9f7fd424)
+![Diagrama de ER](https://github.com/yabukithiago/Hestia-Technology/assets/120516305/7435d663-e268-47b6-bf82-ee57bcb569f3)
+
 </div>
 
 ## Diagrama de Classes
