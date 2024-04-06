@@ -37,34 +37,22 @@
 ![Diagrama de Classes]![image](https://github.com/yabukithiago/Hestia-Technology/assets/120516305/bc987002-2007-4c51-a61a-1121ba76dcff)
 </div>
 
-## Diagrama de Sequência-Criar Projeto
+## Diagrama de Sequência-Criação de Orçamentos
 <div align = "center">
 
-![Captura de ecrã 2024-03-10 191202](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/93e7b577-1dae-4fd3-b093-42638356640a)
+![Captura de ecrã 2024-04-06 193617](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/49b77389-1a96-43d8-bb33-ac0c66c3340e)
 </div>
 
-## Diagrama de Sequência-Visualizar Projeto
+## Diagrama de Sequência-Gestão de Tarefas e Prazos
 <div align = "center">
 
-![Captura de ecrã 2024-03-10 173755](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/b1e0e8dc-9196-4532-ac5b-a0e962ed46d8)
+![Captura de ecrã 2024-04-06 193853](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/1978f87d-588c-4700-b56a-a0c961f802f9)
 </div>
 
-## Diagrama de Sequência-Atribuir Tarefas
+## Diagrama de Sequência-Comunicação e Colaboração
 <div align = "center">
 
-![Captura de ecrã 2024-03-10 174010](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/4bf52151-0a20-4356-b308-f9907ab45ffb)
-</div>
-
-## Diagrama de Sequência-Convite Cliente
-<div align = "center">
-
-![Captura de ecrã 2024-03-10 180927](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/7660add2-a999-4041-b650-a7ffa64bd748)
-</div>
-
-## Diagrama de Sequência-Comunicação
-<div align = "center">
-
-![Captura de ecrã 2024-03-10 190417](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/a71e3581-e157-40f6-9cf2-b455768848ba)
+![Captura de ecrã 2024-04-06 193301](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/d4cce12a-710c-497c-aed1-c35cfc739c9e)
 </div>
 
 # Mockups
