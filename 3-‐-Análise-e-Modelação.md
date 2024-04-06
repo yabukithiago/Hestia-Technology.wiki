@@ -34,7 +34,7 @@
 ## Diagrama de Classes
 <div align = "center">
 
-![Diagrama de Classes](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/0198ef7a-b171-44b7-8c77-9d6b59091ef7)
+![Diagrama de Classes]![image](https://github.com/yabukithiago/Hestia-Technology/assets/120516305/bc987002-2007-4c51-a61a-1121ba76dcff)
 </div>
 
 ## Diagrama de Sequência-Criar Projeto
