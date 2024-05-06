@@ -92,7 +92,7 @@
 ## Criar um orçamento
 <div align = "center">
 
-![Criação de um orçamento](![image](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/243d5a16-3896-442e-8d79-9b10944c3e06))
+![Criação de um orçamento](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/243d5a16-3896-442e-8d79-9b10944c3e06)
 </div>
 
 ## Gerir Tarefas e Prazos
