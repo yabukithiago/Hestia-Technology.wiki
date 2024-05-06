@@ -98,11 +98,11 @@
 ## Gerir Tarefas e Prazos
 <div align = "center">
 
-![Gestão de tarefas e prazos](![image](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/6aa282e1-19c3-4576-9f9a-10e4c6857d24))
+![Gestão de tarefas e prazos](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/6aa282e1-19c3-4576-9f9a-10e4c6857d24)
 </div>
 
 ## Comunicar e Colaborar
 <div align = "center">
 
-![Comunicação e colaboração](![image](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/e8cdbc01-b41f-487a-b719-fb34da1e7346))
+![Comunicação e colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/e8cdbc01-b41f-487a-b719-fb34da1e7346)
 </div>
