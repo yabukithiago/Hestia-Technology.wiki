@@ -59,13 +59,13 @@
 
 # Mockups
 
-## Login
+## Login na plataforma
 <div align = "center">
 
 ![Realizar login na plataforma](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/cf924079-1d59-4b8b-83fb-a6996ed0f51c)
 </div>
 
-## Projeto
+## Visualização dos projetos
 <div align = "center">
 
 ![Adicionar um projeto na plataforma](https://github.com/yabukithiago/Hestia-Technology/assets/23124576/d1cc914a-aa5e-4539-8727-813dc2badd71)
@@ -95,13 +95,13 @@
 ![Criação de um orçamento](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/243d5a16-3896-442e-8d79-9b10944c3e06)
 </div>
 
-## Gerir Tarefas e Prazos
+## Gerir tarefas e prazos
 <div align = "center">
 
 ![Gestão de tarefas e prazos](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/6aa282e1-19c3-4576-9f9a-10e4c6857d24)
 </div>
 
-## Comunicar e Colaborar
+## Comunicar e colaborar
 <div align = "center">
 
 ![Comunicação e colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/118136805/e8cdbc01-b41f-487a-b719-fb34da1e7346)
