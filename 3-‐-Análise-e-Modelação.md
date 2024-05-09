@@ -4,18 +4,19 @@
 ### Criação de Orçamentos
 <div align = "center">
 
-![Criação de Orçamentos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/99d5fde4-5456-4da9-a9e9-d0ca441a7cd9)
+![Criação de Orçamentos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/7072a1da-6b4d-4990-b598-91f252f2a4f8)
 </div>
 
 ### Gestão de Tarefas e Prazos
 <div align = "center">
 
-![Gestão de Tarefas e Prazos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/42754cc3-e804-4897-9ebc-9d22e3e974b4)</div>
+![Gestão de Tarefas e Prazos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/ea7bcf19-72cf-47d3-a54d-4da4c812031a)
+</div>
 
 ### Comunicação e Colaboração
 <div align = "center">
 
-![Comunicação e Colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/79af6c00-beb8-46ef-b5cb-84ddebcc8336)
+![Comunicação e Colaboração](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/506575fa-2b33-42b9-9220-b4f332e93447)
 </div>
 
 ## Diagrama Casos de Uso
