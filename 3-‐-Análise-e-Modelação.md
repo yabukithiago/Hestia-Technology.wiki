@@ -4,7 +4,7 @@
 ### Criação de Orçamentos
 <div align = "center">
 
-![Criação de Orçamentos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/7072a1da-6b4d-4990-b598-91f252f2a4f8)
+![Criação de Orçamentos](https://github.com/yabukithiago/Hestia-Technology/assets/120135277/f6951c3e-d957-4a73-82d2-652f885ddb59)
 </div>
 
 ### Gestão de Tarefas e Prazos
