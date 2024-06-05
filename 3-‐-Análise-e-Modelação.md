@@ -43,14 +43,14 @@
 
 <div align = "center">
 
-![Captura de ecrã 2024-04-06 193617](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/49b77389-1a96-43d8-bb33-ac0c66c3340e)
-</div>
+![image](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/717a58b9-861d-4485-bb8d-2f4d3d73065d)
+
 
 ### Gestão de Tarefas e Prazos
 <div align = "center">
 
-![Captura de ecrã 2024-04-06 193853](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/1978f87d-588c-4700-b56a-a0c961f802f9)
-</div>
+![image](https://github.com/yabukithiago/Hestia-Technology/assets/121576969/f6a03c2d-ee5d-459d-b9a3-32f3084829c4)
+
 
 ### Comunicação e Colaboração
 <div align = "center">
